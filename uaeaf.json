@@ -1865,6 +1865,13 @@
             "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/testing/uaeaf-liveries/F-35-UAEAF-1.png"
           ],
           "credits": "BorecPepik"
+        },
+        {
+          "name": "F-35I ig",
+          "texture": [
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/testing/uaeaf-liveries/F-35-onyx-UAEAF.png"
+          ],
+          "credits": "onyx"
         }
       ],
       "labels": [
