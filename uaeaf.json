@@ -52,7 +52,7 @@
           "credits": "BorecPepik"
         },
         {
-          "name": "Nasr 2",
+          "name": "Nasr 2 Borb",
           "texture": [
             "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/testing/uaeaf-liveries/al-nasr/al-nasr-alphajet-fuselage-2.png",
             "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/testing/uaeaf-liveries/al-nasr/al-nasr-alphajet-wings.png"
@@ -60,7 +60,7 @@
           "credits": "BorecPepik"
         },
         {
-          "name": "Nasr 3 Beluga",
+          "name": "Nasr 3 Assassin",
           "texture": [
             "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/testing/uaeaf-liveries/al-nasr/al-nasr-alphajet-fuselage-3.png",
             "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/testing/uaeaf-liveries/al-nasr/al-nasr-alphajet-wings.png"
@@ -68,7 +68,7 @@
           "credits": "BorecPepik"
         },
         {
-          "name": "Nasr 4 Assassin",
+          "name": "Nasr 4 Beluga",
           "texture": [
             "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/testing/uaeaf-liveries/al-nasr/al-nasr-alphajet-fuselage-4.png",
             "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/testing/uaeaf-liveries/al-nasr/al-nasr-alphajet-wings.png"
@@ -76,9 +76,17 @@
           "credits": "BorecPepik"
         },
         {
-          "name": "Nasr 5 Birb",
+          "name": "Nasr 5 Arnav",
           "texture": [
             "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/testing/uaeaf-liveries/al-nasr/al-nasr-alphajet-fuselage-5.png",
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/testing/uaeaf-liveries/al-nasr/al-nasr-alphajet-wings.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Nasr 6 Havoc",
+          "texture": [
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/testing/uaeaf-liveries/al-nasr/al-nasr-alphajet-fuselage-6.png",
             "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/testing/uaeaf-liveries/al-nasr/al-nasr-alphajet-wings.png"
           ],
           "credits": "BorecPepik"
