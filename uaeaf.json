@@ -155,7 +155,15 @@
         },
         "a33x backup_230250_4631": {
             "name": "Airbus a330-900neo",
-            "liveries": [],
+            "liveries": [
+                        {
+          "name": "Lightning Airways",
+          "texture": [
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/main/uaeaf-liveries/other/lgta339possible.png"
+          ],
+          "credits": "idk"
+        }
+            ],
             "labels": [
                 "Texture"
             ],
@@ -237,6 +245,13 @@
           "name": "BlueSky's Airways",
           "texture": [
             "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/main/uaeaf-liveries/other/PSD3.png"
+          ],
+          "credits": "idk"
+        }, 
+        {
+          "name": "Lightning Airways",
+          "texture": [
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/main/uaeaf-liveries/other/a350-900201.jpg555.png"
           ],
           "credits": "idk"
         }
