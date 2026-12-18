@@ -254,6 +254,20 @@
             "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/main/uaeaf-liveries/other/a350-900201.jpg555.png"
           ],
           "credits": "idk"
+        }, 
+        {
+          "name": "Kerala Airlines 1",
+          "texture": [
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/main/uaeaf-liveries/other/KERALAAIRLINES_PERIYAR_VT0KL_DUBAIAIRSHOW.png"
+          ],
+          "credits": "idk"
+        }, 
+        {
+          "name": "Kerala Airlines 2",
+          "texture": [
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/main/uaeaf-liveries/other/BharatapuzhaKeralaAirlinesDXBAIRSHOW.png"
+          ],
+          "credits": "idk"
         }
       ],
             "labels": [
