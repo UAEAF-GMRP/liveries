@@ -1009,7 +1009,18 @@
         },
         "rafale": {
             "name": "Dessault Rafale M",
-            "liveries": [],
+            "liveries": [
+       {
+          "name": "Aether airways",
+          "texture": [
+            "",
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/main/uaeaf-liveries/other/Rafale-1-UAEAF.png",
+            "",
+            ""
+          ],
+          "credits": "idk"
+        },
+            ],
             "labels": [
                 "Normal map",
                 "Main texture",
