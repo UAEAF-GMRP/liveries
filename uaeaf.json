@@ -125,7 +125,15 @@
         },
         "a320 2023_427352_4646": {
             "name": "Airbus a321neo",
-            "liveries": [],
+            "liveries": [
+       {
+          "name": "Sunrise",
+          "texture": [
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/main/uaeaf-liveries/other/Sunrise_A321neo.png"
+          ],
+          "credits": "idk"
+        }
+            ],
             "labels": [
                 "Texture"
             ],
@@ -1033,6 +1041,16 @@
             ""
           ],
           "credits": "idk"
+        },
+        {
+          "name": "UAEAF Rafale Display",
+          "texture": [
+            "",
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/main/uaeaf-liveries/other/dubai_air_show_rafale.png",
+            "",
+            ""
+          ],
+          "credits": "idk"
         }
             ],
             "labels": [
@@ -1225,8 +1243,16 @@
             ]
         },
         "f16": {
-            "name": "General Dynamics F16 Fighting Falcon",
-            "liveries": [],
+            "name": "General Dynamics F-16 Fighting Falcon",
+            "liveries": [
+        {
+          "name": "Belgian Air Force",
+          "texture": [
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/main/uaeaf-liveries/other/BAF_31_Tigers_V2.png"
+          ],
+          "credits": "idk"
+        }
+            ],
             "labels": [
                 "Texture"
             ],
