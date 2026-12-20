@@ -537,7 +537,15 @@
         },
         "EL AL 737-900_427352_2769": {
             "name": "Boeing b737-MAX8",
-            "liveries": [],
+            "liveries": [
+        {
+          "name": "AN-81-1",
+          "texture": [
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/testing/uaeaf-liveries/737.png"
+          ],
+          "credits": "Tarun ig"
+        }
+      ],
             "labels": [
                 "Texture"
             ],
