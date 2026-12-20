@@ -677,7 +677,16 @@
         },
         "77f_380019_6079": {
             "name": "Boeing b777-200F",
-            "liveries": [],
+            "liveries": [
+        {
+          "name": "Wakb Airlifting sqn",
+          "texture": [
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/testing/uaeaf-liveries/777F-UAEAF.png",
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/testing/uaeaf-liveries/777F-UAEAF.png"
+          ],
+          "credits": "BorecPepik"
+        }
+      ],
             "labels": [
                 "Metallic Roughness shader",
                 "Texture"
@@ -1202,7 +1211,15 @@
         },
         "A10 II Warthog_310810_2310": {
             "name": "Fairchild A10-C Thunderbolt II Warthog",
-            "liveries": [],
+            "liveries": [
+         {
+              "name": "UAE A-10",
+              "texture": [
+                  "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/testing/uaeaf-liveries/A-10C-gray-mouth-UAEAF.png"
+              ],
+              "credits": "BorecPepik"
+          }
+            ],
             "labels": [
                 "Texture"
             ],
