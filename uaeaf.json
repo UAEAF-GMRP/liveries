@@ -710,7 +710,15 @@
         },
         "777_300": {
             "name": "Boeing b777-300ER",
-            "liveries": [],
+            "liveries": [
+        {
+          "name": "UAE gov",
+          "texture": [
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/testing/uaeaf-liveries/A6-SIL_777-300ER_UAE-PR.png"
+          ],
+          "credits": "BorecPepik"
+        }
+      ],
             "labels": [
                 "Specular shader",
                 "Texture"
@@ -1008,7 +1016,72 @@
         },
         "alphajet_paf": {
             "name": "Dessault - Dornier Alpha Jet",
-            "liveries": [],
+            "liveries": [
+                 {
+          "name": "Nasr 1 Borec",
+          "texture": [
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/testing/uaeaf-liveries/al-nasr/al-nasr-alphajet-fuselage-1.png",
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/testing/uaeaf-liveries/al-nasr/al-nasr-alphajet-wings.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Nasr 2 Borb",
+          "texture": [
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/testing/uaeaf-liveries/al-nasr/al-nasr-alphajet-fuselage-2.png",
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/testing/uaeaf-liveries/al-nasr/al-nasr-alphajet-wings.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Nasr 3 Beluga",
+          "texture": [
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/testing/uaeaf-liveries/al-nasr/al-nasr-alphajet-fuselage-3.png",
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/testing/uaeaf-liveries/al-nasr/al-nasr-alphajet-wings.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Nasr 4 Onyx",
+          "texture": [
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/testing/uaeaf-liveries/al-nasr/al-nasr-alphajet-fuselage-4.png",
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/testing/uaeaf-liveries/al-nasr/al-nasr-alphajet-wings.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Nasr 5 Arnie",
+          "texture": [
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/testing/uaeaf-liveries/al-nasr/al-nasr-alphajet-fuselage-5.png",
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/testing/uaeaf-liveries/al-nasr/al-nasr-alphajet-wings.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Nasr 6 A1rbus",
+          "texture": [
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/testing/uaeaf-liveries/al-nasr/al-nasr-alphajet-fuselage-6.png",
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/testing/uaeaf-liveries/al-nasr/al-nasr-alphajet-wings.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Nasr 7 Infinity",
+          "texture": [
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/testing/uaeaf-liveries/al-nasr/al-nasr-alphajet-fuselage-7.png",
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/testing/uaeaf-liveries/al-nasr/al-nasr-alphajet-wings.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Nasr 0 Unlabeled",
+          "texture": [
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/testing/uaeaf-liveries/al-nasr/al-nasr-alphajet-fuselage-0.png",
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/testing/uaeaf-liveries/al-nasr/al-nasr-alphajet-wings.png"
+          ],
+          "credits": "BorecPepik"
+        }
+            ],
             "labels": [
                 "Fuselage texture",
                 "Wing texture"
@@ -1056,6 +1129,16 @@
           "texture": [
             "",
             "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/main/uaeaf-liveries/other/dubai_air_show_rafale.png",
+            "",
+            ""
+          ],
+          "credits": "idk"
+        },
+        {
+          "name": "UAE Rafale",
+          "texture": [
+            "",
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/testing/uaeaf-liveries/Rafale-UAEAF-default.png",
             "",
             ""
           ],
@@ -1268,7 +1351,62 @@
             "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/main/uaeaf-liveries/other/BAF_31_Tigers_V2.png"
           ],
           "credits": "idk"
-        }
+        },
+        {
+          "name": "Have Glass",
+          "texture": [
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/testing/uaeaf-liveries/F-16-UAEAF-2.png"
+          ]
+        },
+        {
+          "name": "Nasr 1",
+          "texture": [
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/main/uaeaf-liveries/al-nasr/Nasr-Al-Emarat-1.jpg"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Nasr 2",
+          "texture": [
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/main/uaeaf-liveries/al-nasr/Nasr-Al-Emarat-2.jpg"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Nasr 3",
+          "texture": [
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/main/uaeaf-liveries/al-nasr/Nasr-Al-Emarat-3.jpg"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Nasr 4",
+          "texture": [
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/main/uaeaf-liveries/al-nasr/Nasr-Al-Emarat-4.jpg"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Nasr 5",
+          "texture": [
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/main/uaeaf-liveries/al-nasr/Nasr-Al-Emarat-5.jpg"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Nasr 6",
+          "texture": [
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/main/uaeaf-liveries/al-nasr/Nasr-Al-Emarat-6.jpg"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "Nasr 7",
+          "texture": [
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/main/uaeaf-liveries/al-nasr/Nasr-Al-Emarat-7.jpg"
+          ],
+          "credits": "BorecPepik"
+        }    
             ],
             "labels": [
                 "Texture"
@@ -1649,7 +1787,29 @@
         },
         "su35": {
             "name": "Sukhoi Su-35 Flanker",
-            "liveries": [],
+            "liveries": [
+                {
+          "name": "UAE Super Flanker",
+          "texture": [
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/testing/uaeaf-liveries/Su-35-UAEAF-splinter-camo.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "UAE Digital Camo",
+          "texture": [
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/testing/uaeaf-liveries/su-35-UAEAF-digital-camo.png"
+          ],
+          "credits": "BorecPepik"
+        },
+        {
+          "name": "UAE Tiger Flanker",
+          "texture": [
+            "https://raw.githubusercontent.com/UAEAF-GMRP/liveries/refs/heads/testing/uaeaf-liveries/Su-35-UAEAF.png"
+          ],
+          "credits": "BorecPepik"
+        }
+            ],
             "labels": [
                 "Texture"
             ],
