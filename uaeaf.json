@@ -731,6 +731,24 @@
       "logo": true,
       "name": "Northrop T-38 Talon"
     },
+            "33": {
+            "name": "Airbus a320neo (official)",
+            "liveries": [
+        {
+          "name": "UAE gov",
+          "texture": [
+            "https://raw.githubusercontent.com/josefvybiral2011-design/United-Arab-Emirates-GeoFS/refs/heads/main/Liveries/Airliners/a32neo-UAEAF.png"
+          ],
+          "credits": "BorecPepik"
+        }
+      ],
+            "labels": [
+                "Texture"
+            ],
+            "defshader": [
+                ""
+            ]
+        },
     "40": {
       "name": "Evektor Sportstar",
       "liveries": [],
